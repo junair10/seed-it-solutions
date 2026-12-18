@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T10:37:52.177Z"
+    },
+    "Q0.29": {
+      "questionId": "Q0.29",
+      "title": "Sort Three Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.29-sort-three-integers",
+      "lastSolvedAt": "2026-12-18T16:02:37.869Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T10:37:52.177Z"
+  "lastSynced": "2026-12-18T16:02:37.869Z"
 }
